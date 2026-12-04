@@ -1,0 +1,9 @@
+Django>=5.2,<6.1
+Werkzeug>=3.1,<4
+openpyxl>=3.1,<4
+segno>=1.6,<2
+reportlab>=5.1,<6
+APScheduler>=3.11,<4
+waitress>=3.0,<4
+argon2-cffi>=25.1,<26
+cryptography>=44

@@ -1,0 +1,14 @@
+.venv/
+demo-instance/
+instance/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db*
+*.xlsx
+*.xls
+*.csv
+*.log
+*.zip
+.env
+.env.*
